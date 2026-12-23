@@ -26,11 +26,11 @@ I'm from Dhaka, Bangladesh 🇧🇩 — a Full-Stack Developer 👨🏻‍💻 w
 # 📝 Latest Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Prompt Engineering for Developers: What Actually Works in Production](https://mokammeltanvir.com/blog/prompt-engineering-for-developers)
-- [MySQL Query Optimization in Laravel: What I Fixed in Production](https://mokammeltanvir.com/blog/mysql-query-optimization-laravel)
-- [Building AI Features in Laravel with the Claude API](https://mokammeltanvir.com/blog/building-ai-features-in-laravel)
-- [Nuxt 4 + Laravel API: The Full-Stack Setup I Actually Ship](https://mokammeltanvir.com/blog/nuxt-4-full-stack-with-laravel-api)
-- [Laravel Queues in Production: What Nobody Tells You](https://mokammeltanvir.com/blog/laravel-queue-jobs-real-world)
+- [Moving a Laravel 5.8 App to Laravel 12: Why I Started From an Empty Project](https://mokammeltanvir.com/blog/laravel-5-8-to-12-migration)
+- [Three Date Bugs That Passed My Laravel Tests](https://mokammeltanvir.com/blog/laravel-carbon-date-bugs)
+- [Laravel Queues in Production: The Failures That Don&#39;t Show Up in Logs](https://mokammeltanvir.com/blog/laravel-queue-jobs-real-world)
+- [I Built Guardrails for AI Coding Agents, Then Tested If They Help](https://mokammeltanvir.com/blog/guardrails-for-ai-coding-agents)
+- [bKash and SSLCommerz in Laravel: What Happens After the Customer Pays](https://mokammeltanvir.com/blog/bkash-sslcommerz-laravel)
 <!-- BLOG-POST-LIST:END -->
 
 [Read more on mokammeltanvir.com/blog →](https://mokammeltanvir.com/blog)
